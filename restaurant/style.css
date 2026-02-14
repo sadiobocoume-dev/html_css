@@ -1,0 +1,21 @@
+.container{
+    width: 50%;
+    height: 300px;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    align-content: space-between;
+  
+   
+}
+.child{
+    padding: 1px;
+}
+.grille{
+    display: grid;
+    grid-template-columns: 100px 200px 300px;
+    grid-template-rows: 100px 200px 300px
+ 
+  
+}
+
